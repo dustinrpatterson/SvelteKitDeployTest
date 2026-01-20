@@ -23,6 +23,9 @@
 			<li aria-current={page.url.pathname === '/about' ? 'page' : undefined}>
 				<a href={resolve('/about')}>About</a>
 			</li>
+			<li aria-current={page.url.pathname === '/dog' ? 'page' : undefined}>
+				<a href={resolve('/dog')}>Dog</a>
+			</li>
 			<li aria-current={page.url.pathname.startsWith('/sverdle') ? 'page' : undefined}>
 				<a href={resolve('/sverdle')}>Sverdle</a>
 			</li>
